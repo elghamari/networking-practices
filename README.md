@@ -44,7 +44,7 @@ Baseline numbers (before starting):
 - [x] Join at least 3 developer communities (DEV.to @mohammed_elghamari_c7ea5 intro post published; Discord Rust Programming Language Community intro posted, Reactiflux application pending; daily.dev @elghamarimohammed) — engaged in 3 discussions (2 DEV.to comments, 1 daily.dev comment, evidence in community-participation/)
 
 ### Phase 4 — Peer Collaboration
-- [ ] Peer review session with cohort members (to do with peers directly)
+- [x] Peer review session with cohort members (with Ayoub Outrgua at campus; notes in peer-collaboration/peer-review-session.md)
 - [x] Endorse peers (Ayoub Outrgua: Java/Rust/Git; Ismail Sayen: Terraform/Docker/Kubernetes; Ahmed Baid: Spring Boot/Rust/Next.js; Youssef El Asri: Java/Rust/Git — evidence in peer-collaboration/)
 
 ### Phase 5 — Market Engagement
