@@ -11,4 +11,4 @@ Screenshots: `linkedin_complete.png`, `linkedin_about.png`,
 - Connections: 2,027 (2026-12-28), up from 1,782 in October 2026 (+245)
 - Followers: 2,029
 - 21+ professional groups (Java/Spring Boot, Go, React, Angular, Morocco jobs)
-- Peer endorsements given to 4 campus peers (see `../peer-collaboration/`)
+- Peer endorsements given to 4 campus peers (see `../market-engagement/professional_connections/peer-engagement/`)
