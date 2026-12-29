@@ -44,8 +44,8 @@ Baseline numbers (before starting):
 - [x] Join at least 3 developer communities (DEV.to @mohammed_elghamari_c7ea5 intro post published; Discord Rust Programming Language Community intro posted, Reactiflux application pending; daily.dev @elghamarimohammed) — engaged in 3 discussions (2 DEV.to comments, 1 daily.dev comment, evidence in community-participation/)
 
 ### Phase 4 — Peer Collaboration
-- [x] Peer review session with cohort members (with Ayoub Outrgua at campus; notes in peer-collaboration/peer-review-session.md)
-- [x] Endorse peers (Ayoub Outrgua: Java/Rust/Git; Ismail Sayen: Terraform/Docker/Kubernetes; Ahmed Baid: Spring Boot/Rust/Next.js; Youssef El Asri: Java/Rust/Git — evidence in peer-collaboration/)
+- [x] Peer review session with cohort members (with Ayoub Outrgua at campus; notes in market-engagement/professional_connections/peer-engagement/peer-review-session.md)
+- [x] Endorse peers (Ayoub Outrgua: Java/Rust/Git; Ismail Sayen: Terraform/Docker/Kubernetes; Ahmed Baid: Spring Boot/Rust/Next.js; Youssef El Asri: Java/Rust/Git — evidence in market-engagement/professional_connections/peer-engagement/)
 
 ### Phase 5 — Market Engagement
 - [x] Professional network presence (2,027 LinkedIn connections, 2,029 followers; no direct recruiter messages by choice)
@@ -59,6 +59,6 @@ Baseline numbers (before starting):
 - `final-profiles/` — completed LinkedIn and GitHub profiles, connections, posts
 - `github-exploration/` — forked/starred repositories, followed developers, community participation
 - `market-engagement/` — professional connections and discussions
-- `peer-collaboration/` — peer endorsement evidence
+- `market-engagement/professional_connections/peer-engagement/` — peer endorsement evidence
 - `research-notes.md` — Phase 1 profile/open-source research
 - `events/` — networking event proof (bonus)
