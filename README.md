@@ -23,7 +23,7 @@ developer community.
 | GitHub followers / following | 26 / 24 | 30 / 30 |
 | GitHub forks | 3 | 8 |
 | GitHub starred / watching | 12 / 1 | 22 / 6 |
-| GitHub repositories | 31 | 37 |
+| GitHub repositories | 30 | 37 |
 
 Baseline screenshots (before any modification) are in `baseline/`.
 
@@ -39,7 +39,7 @@ spring-petclinic, realworld, next.js, spring-boot).
 ## Phase 2 — LinkedIn Optimization
 
 - About rewritten with the full physics-to-software background
-  (`final-profiles/linkedin_complete.png`)
+  (`final-profiles/linkedin_about.png`)
 - 2,027 connections, +245 over the October 2026 baseline
   (`final-profiles/linkedin_connections.png`)
 - Project posts, evidence in `final-profiles/linkedin_posts/`:
@@ -72,6 +72,8 @@ spring-petclinic, realworld, next.js, spring-boot).
 - Endorsed 4 campus peers on LinkedIn: Ayoub Outrgua (Java, Rust, Git),
   Ismail Sayen (Terraform, Docker, Kubernetes), Ahmed Baid (Spring Boot,
   Rust, Next.js), Youssef El Asri (Java, Rust, Git).
+- Shared a learning resource with the cohort on LinkedIn (rustlings for
+  learning Rust) (`sharing_resources_rustlings.png`).
 - Wrote LinkedIn recommendations for 2 campus peers: Ayoub Outrgua and
   Yassine El Hamdi (`recommendations_given.png`).
   Evidence in `market-engagement/professional_connections/peer-engagement/`.
