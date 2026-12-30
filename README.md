@@ -20,7 +20,7 @@ developer community.
 | --- | --- | --- |
 | LinkedIn connections | 1,782 (Oct 2026) | 2,027 (2026-12-28), +245 |
 | LinkedIn followers | — | 2,029 |
-| GitHub followers / following | 26 / 24 | 30 / 30 |
+| GitHub followers / following | 26 / 24 | 31 / 30 |
 | GitHub forks | 3 | 8 |
 | GitHub starred / watching | 12 / 1 | 22 / 6 |
 | GitHub repositories | 30 | 37 |
