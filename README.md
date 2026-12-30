@@ -39,7 +39,7 @@ spring-petclinic, realworld, next.js, spring-boot).
 ## Phase 2 — LinkedIn Optimization
 
 - About rewritten with the full physics-to-software background
-  (`final-profiles/linkedin_about.png`)
+  (`final-profiles/linkedin_complete.png`)
 - 2,027 connections, +245 over the October 2026 baseline
   (`final-profiles/linkedin_connections.png`)
 - Project posts, evidence in `final-profiles/linkedin_posts/`:
@@ -89,7 +89,7 @@ spring-petclinic, realworld, next.js, spring-boot).
 
 - Attended GITEX AFRICA 2026 in Marrakech and shared the experience on
   LinkedIn (55 reactions, 4 comments, 1,000 impressions).
-  Evidence in `events/`.
+  Evidence in `events/event1_photos/`.
 
 ## Evidence Index
 
