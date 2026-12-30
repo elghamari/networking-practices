@@ -72,6 +72,8 @@ spring-petclinic, realworld, next.js, spring-boot).
 - Endorsed 4 campus peers on LinkedIn: Ayoub Outrgua (Java, Rust, Git),
   Ismail Sayen (Terraform, Docker, Kubernetes), Ahmed Baid (Spring Boot,
   Rust, Next.js), Youssef El Asri (Java, Rust, Git).
+- Wrote LinkedIn recommendations for 2 campus peers: Ayoub Outrgua and
+  Yassine El Hamdi (`recommendations_given.png`).
   Evidence in `market-engagement/professional_connections/peer-engagement/`.
 
 ## Phase 5 — Market Engagement
